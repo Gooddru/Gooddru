@@ -36,7 +36,7 @@
 
 - **Telegram (preferred):** [@Gooddru](https://t.me/gooddru)
 - **Email:** [trollbabich1@mail.ru](mailto:trollbabich1@mail.ru) | [altx2005@gmail.com](mailto:altx2005@gmail.com)
-- **VK:** [@niggggadie](https://vk.ru/niggggadie)
+- **VK:** [@gooddru](https://vk.ru/gooddru)
 
 ## 📊 Stats
 
