@@ -2,9 +2,9 @@ name: Update GitHub Stats Cards
 
 on:
   schedule:
-   
-    - cron: '0 0 * * *'
-  workflow_dispatch: 
+    
+    - cron: '0 21 * * *'
+  workflow_dispatch:
 
 jobs:
   build:
@@ -19,7 +19,9 @@ jobs:
       - name: Generate Profile Summary Cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
         with:
           USERNAME: Gooddru
           THEME: merko
+          TIME_ZONE: Europe/Moscow
