@@ -42,7 +42,7 @@
 
 <p align="center">
   <img src="./profile-summary-card-output/merko/3-stats.svg" height="165" alt="GitHub Stats" />
-  <img src="./profile-summary-card-output/merko/2-most-commit-language.svg" height="165" alt="Language Stats" />
+  <img src="./profile-summary-card-output/merko/1-repos-per-language.svg" height="165" alt="Repos per Language" />
 </p>
 
 <p align="center">
