@@ -46,9 +46,8 @@
 </p>
 
 <p align="center">
-  <img src="https://herokuapp.com" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gooddru&theme=merko&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
-
 
 <p align="center">
   <br>
